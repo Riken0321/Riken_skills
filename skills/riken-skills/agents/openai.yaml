@@ -1,0 +1,4 @@
+interface:
+  display_name: "Riken"
+  short_description: "按 Riken 的工作习惯处理决策、工程验证、学习推导和写作交付"
+  default_prompt: "使用 $riken-skills 按当前目标和授权范围处理任务。"
